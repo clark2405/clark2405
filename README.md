@@ -47,9 +47,7 @@ I build software end to end — web platforms, mobile apps, desktop tools, and t
 ### CONNECT / UPLINK
 
 *   **Website:** [clarkjaca.com](https://www.clarkjaca.com)
-*   **LinkedIn:** [linkedin.com/in/clarkjaca](https://linkedin.com)
-*   **Email:** [clarkjaca@gmail.com](mailto:clarkjaca@gmail.com)
-
+*   **Email:** [connect@clarkjaca.com](mailto:connect@clarkjaca.com)
 ```
 └─ SYSTEM UPLINK TERMINATED // [BYE]
 ```
