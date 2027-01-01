@@ -34,7 +34,7 @@
   <path class="bracket" d="M802 298 H818 V282"/>
 
   <text class="title" x="52" y="30">CONTRIBUTION ACTIVITY // LAST 31 DAYS</text>
-  <text class="meta" x="792" y="30" text-anchor="end">TOTAL 285 · PEAK 51 · 2026-12-01 → 2026-12-31</text>
+  <text class="meta" x="792" y="30" text-anchor="end">TOTAL 285 · PEAK 51 · 2026-12-02 → 2027-01-01</text>
 
   <g>
     <line class="grid" x1="52" x2="792" y1="256" y2="256"/>
@@ -47,47 +47,47 @@
     <text class="axis" x="42" y="109.5" text-anchor="end">39</text>
     <line class="grid" x1="52" x2="792" y1="56" y2="56"/>
     <text class="axis" x="42" y="59.5" text-anchor="end">52</text>
-    <text class="axis" x="52" y="276" text-anchor="middle">12/01</text>
-    <text class="axis" x="175.33333333333331" y="276" text-anchor="middle">12/06</text>
-    <text class="axis" x="298.66666666666663" y="276" text-anchor="middle">12/11</text>
-    <text class="axis" x="422" y="276" text-anchor="middle">12/16</text>
-    <text class="axis" x="545.3333333333333" y="276" text-anchor="middle">12/21</text>
-    <text class="axis" x="668.6666666666667" y="276" text-anchor="middle">12/26</text>
-    <text class="axis" x="792" y="276" text-anchor="middle">12/31</text>
+    <text class="axis" x="52" y="276" text-anchor="middle">12/02</text>
+    <text class="axis" x="175.33333333333331" y="276" text-anchor="middle">12/07</text>
+    <text class="axis" x="298.66666666666663" y="276" text-anchor="middle">12/12</text>
+    <text class="axis" x="422" y="276" text-anchor="middle">12/17</text>
+    <text class="axis" x="545.3333333333333" y="276" text-anchor="middle">12/22</text>
+    <text class="axis" x="668.6666666666667" y="276" text-anchor="middle">12/27</text>
+    <text class="axis" x="792" y="276" text-anchor="middle">01/01</text>
   </g>
-  <path d="M52.0,256.0 L76.7,256.0 L101.3,248.3 L126.0,256.0 L150.7,256.0 L175.3,256.0 L200.0,256.0 L224.7,256.0 L249.3,256.0 L274.0,256.0 L298.7,256.0 L323.3,256.0 L348.0,240.6 L372.7,256.0 L397.3,244.5 L422.0,256.0 L446.7,209.8 L471.3,140.6 L496.0,171.4 L520.7,232.9 L545.3,256.0 L570.0,252.2 L594.7,121.4 L619.3,182.9 L644.0,159.8 L668.7,59.8 L693.3,182.9 L718.0,106.0 L742.7,240.6 L767.3,232.9 L792.0,229.1 L792.0,256 L52,256 Z" fill="url(#fill)"/>
-  <path class="line draw" d="M52.0,256.0 L76.7,256.0 L101.3,248.3 L126.0,256.0 L150.7,256.0 L175.3,256.0 L200.0,256.0 L224.7,256.0 L249.3,256.0 L274.0,256.0 L298.7,256.0 L323.3,256.0 L348.0,240.6 L372.7,256.0 L397.3,244.5 L422.0,256.0 L446.7,209.8 L471.3,140.6 L496.0,171.4 L520.7,232.9 L545.3,256.0 L570.0,252.2 L594.7,121.4 L619.3,182.9 L644.0,159.8 L668.7,59.8 L693.3,182.9 L718.0,106.0 L742.7,240.6 L767.3,232.9 L792.0,229.1"/>
+  <path d="M52.0,256.0 L76.7,248.3 L101.3,256.0 L126.0,256.0 L150.7,256.0 L175.3,256.0 L200.0,256.0 L224.7,256.0 L249.3,256.0 L274.0,256.0 L298.7,256.0 L323.3,240.6 L348.0,256.0 L372.7,244.5 L397.3,256.0 L422.0,209.8 L446.7,140.6 L471.3,171.4 L496.0,232.9 L520.7,256.0 L545.3,252.2 L570.0,121.4 L594.7,182.9 L619.3,159.8 L644.0,59.8 L668.7,182.9 L693.3,106.0 L718.0,240.6 L742.7,232.9 L767.3,229.1 L792.0,256.0 L792.0,256 L52,256 Z" fill="url(#fill)"/>
+  <path class="line draw" d="M52.0,256.0 L76.7,248.3 L101.3,256.0 L126.0,256.0 L150.7,256.0 L175.3,256.0 L200.0,256.0 L224.7,256.0 L249.3,256.0 L274.0,256.0 L298.7,256.0 L323.3,240.6 L348.0,256.0 L372.7,244.5 L397.3,256.0 L422.0,209.8 L446.7,140.6 L471.3,171.4 L496.0,232.9 L520.7,256.0 L545.3,252.2 L570.0,121.4 L594.7,182.9 L619.3,159.8 L644.0,59.8 L668.7,182.9 L693.3,106.0 L718.0,240.6 L742.7,232.9 L767.3,229.1 L792.0,256.0"/>
   <g>
-    <circle class="pt" cx="52.0" cy="256.0" r="2.6"><title>2026-12-01: 0</title></circle>
-    <circle class="pt" cx="76.7" cy="256.0" r="2.6"><title>2026-12-02: 0</title></circle>
-    <circle class="pt" cx="101.3" cy="248.3" r="2.6"><title>2026-12-03: 2</title></circle>
-    <circle class="pt" cx="126.0" cy="256.0" r="2.6"><title>2026-12-04: 0</title></circle>
-    <circle class="pt" cx="150.7" cy="256.0" r="2.6"><title>2026-12-05: 0</title></circle>
-    <circle class="pt" cx="175.3" cy="256.0" r="2.6"><title>2026-12-06: 0</title></circle>
-    <circle class="pt" cx="200.0" cy="256.0" r="2.6"><title>2026-12-07: 0</title></circle>
-    <circle class="pt" cx="224.7" cy="256.0" r="2.6"><title>2026-12-08: 0</title></circle>
-    <circle class="pt" cx="249.3" cy="256.0" r="2.6"><title>2026-12-09: 0</title></circle>
-    <circle class="pt" cx="274.0" cy="256.0" r="2.6"><title>2026-12-10: 0</title></circle>
-    <circle class="pt" cx="298.7" cy="256.0" r="2.6"><title>2026-12-11: 0</title></circle>
-    <circle class="pt" cx="323.3" cy="256.0" r="2.6"><title>2026-12-12: 0</title></circle>
-    <circle class="pt" cx="348.0" cy="240.6" r="2.6"><title>2026-12-13: 4</title></circle>
-    <circle class="pt" cx="372.7" cy="256.0" r="2.6"><title>2026-12-14: 0</title></circle>
-    <circle class="pt" cx="397.3" cy="244.5" r="2.6"><title>2026-12-15: 3</title></circle>
-    <circle class="pt" cx="422.0" cy="256.0" r="2.6"><title>2026-12-16: 0</title></circle>
-    <circle class="pt" cx="446.7" cy="209.8" r="2.6"><title>2026-12-17: 12</title></circle>
-    <circle class="pt" cx="471.3" cy="140.6" r="2.6"><title>2026-12-18: 30</title></circle>
-    <circle class="pt" cx="496.0" cy="171.4" r="2.6"><title>2026-12-19: 22</title></circle>
-    <circle class="pt" cx="520.7" cy="232.9" r="2.6"><title>2026-12-20: 6</title></circle>
-    <circle class="pt" cx="545.3" cy="256.0" r="2.6"><title>2026-12-21: 0</title></circle>
-    <circle class="pt" cx="570.0" cy="252.2" r="2.6"><title>2026-12-22: 1</title></circle>
-    <circle class="pt" cx="594.7" cy="121.4" r="2.6"><title>2026-12-23: 35</title></circle>
-    <circle class="pt" cx="619.3" cy="182.9" r="2.6"><title>2026-12-24: 19</title></circle>
-    <circle class="pt" cx="644.0" cy="159.8" r="2.6"><title>2026-12-25: 25</title></circle>
-    <circle class="pt" cx="668.7" cy="59.8" r="2.6"><title>2026-12-26: 51</title></circle>
-    <circle class="pt" cx="693.3" cy="182.9" r="2.6"><title>2026-12-27: 19</title></circle>
-    <circle class="pt" cx="718.0" cy="106.0" r="2.6"><title>2026-12-28: 39</title></circle>
-    <circle class="pt" cx="742.7" cy="240.6" r="2.6"><title>2026-12-29: 4</title></circle>
-    <circle class="pt" cx="767.3" cy="232.9" r="2.6"><title>2026-12-30: 6</title></circle>
-    <circle class="pt" cx="792.0" cy="229.1" r="2.6"><title>2026-12-31: 7</title></circle>
+    <circle class="pt" cx="52.0" cy="256.0" r="2.6"><title>2026-12-02: 0</title></circle>
+    <circle class="pt" cx="76.7" cy="248.3" r="2.6"><title>2026-12-03: 2</title></circle>
+    <circle class="pt" cx="101.3" cy="256.0" r="2.6"><title>2026-12-04: 0</title></circle>
+    <circle class="pt" cx="126.0" cy="256.0" r="2.6"><title>2026-12-05: 0</title></circle>
+    <circle class="pt" cx="150.7" cy="256.0" r="2.6"><title>2026-12-06: 0</title></circle>
+    <circle class="pt" cx="175.3" cy="256.0" r="2.6"><title>2026-12-07: 0</title></circle>
+    <circle class="pt" cx="200.0" cy="256.0" r="2.6"><title>2026-12-08: 0</title></circle>
+    <circle class="pt" cx="224.7" cy="256.0" r="2.6"><title>2026-12-09: 0</title></circle>
+    <circle class="pt" cx="249.3" cy="256.0" r="2.6"><title>2026-12-10: 0</title></circle>
+    <circle class="pt" cx="274.0" cy="256.0" r="2.6"><title>2026-12-11: 0</title></circle>
+    <circle class="pt" cx="298.7" cy="256.0" r="2.6"><title>2026-12-12: 0</title></circle>
+    <circle class="pt" cx="323.3" cy="240.6" r="2.6"><title>2026-12-13: 4</title></circle>
+    <circle class="pt" cx="348.0" cy="256.0" r="2.6"><title>2026-12-14: 0</title></circle>
+    <circle class="pt" cx="372.7" cy="244.5" r="2.6"><title>2026-12-15: 3</title></circle>
+    <circle class="pt" cx="397.3" cy="256.0" r="2.6"><title>2026-12-16: 0</title></circle>
+    <circle class="pt" cx="422.0" cy="209.8" r="2.6"><title>2026-12-17: 12</title></circle>
+    <circle class="pt" cx="446.7" cy="140.6" r="2.6"><title>2026-12-18: 30</title></circle>
+    <circle class="pt" cx="471.3" cy="171.4" r="2.6"><title>2026-12-19: 22</title></circle>
+    <circle class="pt" cx="496.0" cy="232.9" r="2.6"><title>2026-12-20: 6</title></circle>
+    <circle class="pt" cx="520.7" cy="256.0" r="2.6"><title>2026-12-21: 0</title></circle>
+    <circle class="pt" cx="545.3" cy="252.2" r="2.6"><title>2026-12-22: 1</title></circle>
+    <circle class="pt" cx="570.0" cy="121.4" r="2.6"><title>2026-12-23: 35</title></circle>
+    <circle class="pt" cx="594.7" cy="182.9" r="2.6"><title>2026-12-24: 19</title></circle>
+    <circle class="pt" cx="619.3" cy="159.8" r="2.6"><title>2026-12-25: 25</title></circle>
+    <circle class="pt" cx="644.0" cy="59.8" r="2.6"><title>2026-12-26: 51</title></circle>
+    <circle class="pt" cx="668.7" cy="182.9" r="2.6"><title>2026-12-27: 19</title></circle>
+    <circle class="pt" cx="693.3" cy="106.0" r="2.6"><title>2026-12-28: 39</title></circle>
+    <circle class="pt" cx="718.0" cy="240.6" r="2.6"><title>2026-12-29: 4</title></circle>
+    <circle class="pt" cx="742.7" cy="232.9" r="2.6"><title>2026-12-30: 6</title></circle>
+    <circle class="pt" cx="767.3" cy="229.1" r="2.6"><title>2026-12-31: 7</title></circle>
+    <circle class="pt" cx="792.0" cy="256.0" r="2.6"><title>2027-01-01: 0</title></circle>
   </g>
 </svg>
